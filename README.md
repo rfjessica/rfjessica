@@ -1,4 +1,4 @@
-## Jessica Rangel
+## Olá! Sou Jessica Rangel.
 
 🔍 Profissional de tecnologia com 4 anos de experiência, em transição para a área de Dados.<br>
 🎓 Graduada em Análise e Desenvolvimento de Sistemas, com formação complementar em Análise de Dados.<br>
