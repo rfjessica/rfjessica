@@ -6,9 +6,13 @@
 📚 Pós-graduanda em Ciência de Dados pelo IFSP, com previsão de conclusão em 2028.<br>
 👩🏻 Pronomes: ela/dela
 
+---
+
 [![LinkedIn](https://img.shields.io/badge/Conectar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rfjessica)
 [![Repositórios](https://img.shields.io/badge/Explorar_Repositórios-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rfjessica?tab=repositories)
 [![E-mail](https://img.shields.io/badge/Enviar_um_E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jessicarangel.data@gmail.com)
+
+---
 
 ## Projetos em Destaque
 
@@ -21,5 +25,6 @@ Processo de ETL em Python e dashboards em Power BI para análise de vendas, esto
 ### 💻 [Profissionais Tech nos EUA](https://github.com/rfjessica/ProfissionaisTech)
 Projeto de estudo sobre profissionais de tecnologia nos Estados Unidos, com dados fictícios obtidos por meio de APIs, para praticar limpeza, tratamento e análise de dados.
 
-🚀 Novidades em breve.<br> 
-💜 Obrigada pela visita. Volte sempre!
+---
+
+### 💜 Obrigada pela visita. Volte sempre!
