@@ -16,7 +16,7 @@ Consultoria orientada por dados do IBGE, do Censo Escolar e do ENEM. Sua propost
 ### 🎮 [Nintendo Insights](https://github.com/rfjessica/Nintendo-Insights)
 Projeto em BI que transforma dados de estoque, pedidos e vendas de jogos Nintendo em informações para apoio à tomada de decisão.
 
-### 💻 [Profissionais Tech na América](https://github.com/rfjessica/ColetaDadosAPI)
+### 💻 [Profissionais Tech na América](https://github.com/rfjessica/ProfissionaisTech)
 Projeto de estudo desenvolvido com dados fictícios vindos de APIs, com finalidade de aprendizado e prática em Análise de Dados.
 
 <!--[![Portfólio](https://img.shields.io/badge/Ver_Projetos_Práticos-0284C7?style=for-the-badge&logo=databricks&logoColor=white)](#-projetos-em-destaque)
