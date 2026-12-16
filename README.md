@@ -9,8 +9,8 @@
 <!--[![Portfólio](https://img.shields.io/badge/Ver_Projetos_Práticos-0284C7?style=for-the-badge&logo=databricks&logoColor=white)](#-projetos-em-destaque)
 [![Contato](https://img.shields.io/badge/Falar_Comigo-0F766E?style=for-the-badge&logo=minutemailer&logoColor=white)](#-vamos-conversar)
 
-# 🐍 Minhas contribuições
+# 🐍 Minhas contribuições-->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rfjessica/rfjessica/gh-pages/github-contribution-grid-snake.svg"/>
-</p>-->
+  <img src="https://raw.githubusercontent.com/rfjessica/rfjessica/output/github-contribution-grid-snake.svg"/>
+</p>
