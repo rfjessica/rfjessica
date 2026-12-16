@@ -1,7 +1,9 @@
 ## Jessica Rangel
 
-🔍 Analista de Sistemas com 4 anos de experiência, em transição para a área de Dados.<br>
-🌱 Estudando Excel, SQL, Power BI, Python e IA.<br>
+🔍 Profissional de tecnologia com 4 anos de experiência, em transição para a área de Dados.<br>
+🎓 Formação complementar em Análise de Dados pela Generation Brasil.<br>
+🌱 Conhecimentos em Excel, SQL, Power BI, Python e IA, aplicados em projetos de Análise de Dados e BI.<br>
+📚 Pós-graduanda em Ciência de Dados, pelo IFSP, com previsão de conclusão em 2028.<br>
 👩🏻 Pronomes: ela/dela
 
 [![LinkedIn](https://img.shields.io/badge/Conectar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rfjessica)
@@ -11,13 +13,13 @@
 ## Projetos em Destaque
 
 ### 📊 [Observa Brasil](https://github.com/rfjessica/Observa_Brasil)
-Consultoria orientada por dados do IBGE, do Censo Escolar e do ENEM. Sua proposta é transformar dados complexos em análises que ajudam na alocação de recursos na tecnologia educacional.
+Análise de dados do Censo Escolar, do ENEM e do IBGE, com Python, SQL e Power BI, para identificar desigualdades no acesso a recursos digitais na educação.
 
 ### 🎮 [Nintendo Insights](https://github.com/rfjessica/Nintendo-Insights)
-Projeto em BI que transforma dados de estoque, pedidos e vendas de jogos Nintendo em informações para apoio à tomada de decisão.
+Processo de ETL em Python e dashboards em Power BI para análise de vendas, estoque e pedidos de jogos da Nintendo.
 
-### 💻 [Profissionais Tech na América](https://github.com/rfjessica/ProfissionaisTech)
-Projeto de estudo desenvolvido com dados fictícios vindos de APIs, com finalidade de aprendizado e prática em Análise de Dados.
+### 💻 [Profissionais Tech nos EUA](https://github.com/rfjessica/ProfissionaisTech)
+Projeto de estudo sobre profissionais de tecnologia nos Estados Unidos, com dados fictícios obtidos por meio de APIs, para praticar limpeza, tratamento e análise de dados.
 
 <!--[![Portfólio](https://img.shields.io/badge/Ver_Projetos_Práticos-0284C7?style=for-the-badge&logo=databricks&logoColor=white)](#-projetos-em-destaque)
 [![Contato](https://img.shields.io/badge/Falar_Comigo-0F766E?style=for-the-badge&logo=minutemailer&logoColor=white)](#-vamos-conversar)
