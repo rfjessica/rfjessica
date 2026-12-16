@@ -1,7 +1,7 @@
 ## Jessica Rangel
 
 🔍 Profissional de tecnologia com 4 anos de experiência, em transição para a área de Dados.<br>
-🎓 Graduada em Análise e Desenvolvimento de Sistemas, com formação complementar em Análise de Dados pela Generation Brasil.<br>
+🎓 Graduada em Análise e Desenvolvimento de Sistemas, com formação complementar em Análise de Dados.<br>
 🌱 Conhecimentos em Excel, SQL, Power BI, Python e IA generativa, aplicados em projetos de Análise de Dados e BI.<br>
 📚 Pós-graduanda em Ciência de Dados pelo IFSP, com previsão de conclusão em 2028.<br>
 👩🏻 Pronomes: ela/dela
