@@ -1,8 +1,8 @@
 ## Jessica Rangel
 
-🔭 Analista de Sistemas com 4 anos de experiência, em transição para a área de Dados.<br>
+🔍 Analista de Sistemas com 4 anos de experiência, em transição para a área de Dados.<br>
 🌱 Estudando Excel, SQL, Power BI, Python e IA.<br>
-☺️ Pronomes: ela/dela
+👩🏻 Pronomes: ela/dela
 
 [![LinkedIn](https://img.shields.io/badge/Conectar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rfjessica)
 [![Repositórios](https://img.shields.io/badge/Explorar_Repositórios-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rfjessica?tab=repositories)
