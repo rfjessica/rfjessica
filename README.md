@@ -21,5 +21,5 @@ Processo de ETL em Python e dashboards em Power BI para análise de vendas, esto
 ### 💻 [Profissionais Tech nos EUA](https://github.com/rfjessica/ProfissionaisTech)
 Projeto de estudo sobre profissionais de tecnologia nos Estados Unidos, com dados fictícios obtidos por meio de APIs, para praticar limpeza, tratamento e análise de dados.
 
-💜 Obrigada pela visita. Volte sempre!<br> 
-Novos projetos vêm por aí. 🚀
+🚀 Em breve, novos projetos.<br> 
+💜 Obrigada pela visita. Volte sempre!
