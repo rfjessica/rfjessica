@@ -27,4 +27,5 @@ Projeto de estudo sobre profissionais de tecnologia nos Estados Unidos, com dado
 
 ---
 
-### 💜 Obrigada pela visita. Volte sempre!
+### 💜 Obrigada pela visita. 
+###👋🏻 Volte sempre!
