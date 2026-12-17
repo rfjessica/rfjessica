@@ -4,7 +4,7 @@
 🎓 Graduada em Análise e Desenvolvimento de Sistemas, com formação complementar em Análise de Dados.<br>
 🌱 Conhecimentos em Excel, SQL, Power BI, Python e IA generativa, aplicados em projetos de Análise de Dados e BI.<br>
 📚 Pós-graduanda em Ciência de Dados pelo IFSP, com previsão de conclusão em 2028.<br>
-👩🏻 Pronomes: ela/dela
+👩🏻 Pronomes: ela/dela.
 
 ---
 
@@ -28,4 +28,4 @@ Projeto de estudo sobre profissionais de tecnologia nos Estados Unidos, com dado
 ---
 
 ### 💜 Obrigada pela visita. 
-###👋🏻 Volte sempre!
+Volte sempre! 😉
